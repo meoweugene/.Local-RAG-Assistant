@@ -1,0 +1,6 @@
+streamlit
+onnxruntime
+onnxruntime-genai
+pypdf
+python-docx
+numpy
